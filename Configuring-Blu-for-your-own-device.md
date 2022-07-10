@@ -14,8 +14,17 @@ It is necessary that you know your device’s Bluetooth protocol. You need to kn
 ### Clone the Blu Playground
 Before doing anything else, you should first clone the [Blu Playground](https://github.com/maxherrmann/blu-playground).
 
+```sh
+git clone https://github.com/maxherrmann/blu-playground.git
+```
+
 ### Duplicate the Starter Kit example
 After cloning the playground, duplicate the [Starter Kit example](https://github.com/maxherrmann/blu-playground/tree/main/examples/starter-kit) located in the `/examples/starter-kit` directory and rename it. Choose a name that resembles your device, e.g. `my-device`.
+
+```sh
+cd blu-playground
+cp -pr examples/starter-kit -T examples/my-device
+```
 
 ### Configure the example
 Open the `/example.js` file within the newly created directory and edit the `name` and `description` properties according to your device. Here’s an example:
