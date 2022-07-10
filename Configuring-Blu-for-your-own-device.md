@@ -352,6 +352,10 @@ Open the playground, reload it if necessary and connect your device. Once the de
 
 ## Useful links
 
+### Bluetooth specification
+- [List of assigned numbers, e.g. GATT UUIDs (Bluetooth SIG)](https://www.bluetooth.com/specifications/assigned-numbers/)
+- [List of public Bluetooth specifications (Bluetooth SIG)](https://www.bluetooth.com/specifications/specs/)
+
 ### Reverse engineering of Bluetooth protocols
-- [Bluetooth Reverse Engineering: Tools and Techniques](https://www.youtube.com/watch?v=gCQ3iSy6R-U)
-- [Reverse Engineering a Bluetooth Lightbulb](https://urish.medium.com/reverse-engineering-a-bluetooth-lightbulb-56580fcb7546)
+- [Bluetooth Reverse Engineering: Tools and Techniques (YouTube)](https://www.youtube.com/watch?v=gCQ3iSy6R-U)
+- [Reverse Engineering a Bluetooth Lightbulb (Medium)](https://urish.medium.com/reverse-engineering-a-bluetooth-lightbulb-56580fcb7546)
