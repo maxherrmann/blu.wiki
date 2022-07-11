@@ -20,7 +20,7 @@
 
 | Name | Type | Description |
 | - | - | - |
-| `isSupported` | `Boolean` | Is Bluetooth supported on this device? |
+| `isSupported` | `Boolean` | Is Bluetooth supported by this browser? Checks if `bluetooth` property is present in [`Navigator`](https://developer.mozilla.org/en-US/docs/Web/API/Navigator). |
 | `isDataTransferLoggingEnabled` | `Boolean` | Is Bluetooth data transfer logging enabled? |
 | `connectedDevices` | `Device[]` | A list of devices that are connected. |
 | `connectedDevice` | `?Device` | The device that was connected last. `null` if there is no device connected. |
@@ -31,7 +31,7 @@
 - Indicates the current availability of Bluetooth.
 
 - **Resolve**
-	- **`Boolean`**: Is Bluetooth available?
+	- **`Boolean`**: Is Bluetooth available at the moment?
 
 ### `enableDataTransferLogging()`
 - Enables Bluetooth data transfer logging.
