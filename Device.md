@@ -49,14 +49,9 @@ const device = new Device(bluetoothDevice: BluetoothDevice)
 
 - Hook function that can be overridden by subclasses. Will be called asynchronously once the device is ready to use, i.e. right before the `connected` event is emitted and the call to `connect()` is resolved.
 
-### `connect(ensureCompleteBluetoothInterface: Boolean = true): Promise<, Error>`
+### `connect(): Promise<, Error>`
 
 - Connect the device.
-
-- **Parameters**
-	- **`ensureCompleteBluetoothInterface: Bool`**: Ensure that the device’s interface is complete? `true` by default.
-    	- `true`: Attempts to connect are rejected when any of the described services, characteristics or descriptors from `serviceDescriptions` are missing from the device’s Bluetooth interface.
-    	- `false`: An incomplete Bluetooth interface, i.e. an interface that misses all or some of the described services, characteristics or descriptors from `serviceDescriptions`, is accepted.
 
 ### `disconnect(): Promise<, Error>`
 
