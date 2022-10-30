@@ -7,21 +7,21 @@
 ```js
 const descriptor = new Descriptor(
 	characteristic: Characteristic,
-	bluetoothDescriptor: BluetoothRemoteGATTDescriptor[,
-	description: DescriptorDescription]
+	bluetoothDescriptor: BluetoothRemoteGATTDescriptor,
+	description: DescriptorDescription
 )
 ```
 - **Parameters**
 	- **[`characteristic: Characteristic`](Characteristic)**: The characteristic that is associated with this descriptor.
 	- **[`bluetoothDescriptor: BluetoothRemoteGATTDescriptor`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTDescriptor)**: The original Web Bluetooth [`BluetoothRemoteGATTDescriptor`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTDescriptor).
-	- (Optional) **[`description: DescriptorDescription`](DescriptorDescription)**: The descriptor’s description. Can be omitted when there is no description.
+	- **[`description: DescriptorDescription`](DescriptorDescription)**: The descriptor’s description.
 
 ## Properties
 
 | Name | Type | Description |
 | - | - | - |
 | `characteristic` | [`Characteristic`](Characteristic) | The characteristic that is associated with this descriptor. |
-| `description` | [`?DescriptorDescription`](DescriptorDescription) | The descriptor’s description. `undefined` if there is no description. |
+| `description` | [`DescriptorDescription`](DescriptorDescription) | The descriptor’s description. |
 | `responseType` | [`typeof Response`](Response) | The descriptor’s default response type. Defaults to [`Response`](Response) itself. |
 | `_bluetoothDescriptor` | [`BluetoothRemoteGATTDescriptor`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTDescriptor) | The original Web Bluetooth [`BluetoothRemoteGATTDescriptor`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTDescriptor). |
 

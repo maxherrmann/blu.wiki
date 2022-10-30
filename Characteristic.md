@@ -7,14 +7,14 @@
 ```js
 const characteristic = new Characteristic(
 	service: Service,
-	bluetoothCharacteristic: BluetoothRemoteGATTCharacteristic[,
-	description: CharacteristicDescription]
+	bluetoothCharacteristic: BluetoothRemoteGATTCharacteristic,
+	description: CharacteristicDescription
 )
 ```
 - **Parameters**
 	- **[`service: Service`](Service)**: The service that is associated with this characteristic.
 	- **[`bluetoothCharacteristic: BluetoothRemoteGATTCharacteristic`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTCharacteristic)**: The original Web Bluetooth [`BluetoothRemoteGATTCharacteristic`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTCharacteristic).
-	- (Optional) **[`description: ?CharacteristicDescription`](CharacteristicDescription)**: The characteristic’s description. Can be omitted when there is no description.
+	- **[`description: CharacteristicDescription`](CharacteristicDescription)**: The characteristic’s description.
 
 ## Extends
 
@@ -33,7 +33,7 @@ const characteristic = new Characteristic(
 | Name | Type | Description |
 | - | - | - |
 | `service` | [`Service`](Service) | The service that is associated with this characteristic. |
-| `description` | [`?CharacteristicDescription`](CharacteristicDescription) | The characteristic’s description. `undefined` if there is no description. |
+| `description` | [`CharacteristicDescription`](CharacteristicDescription) | The characteristic’s description. |
 | `properties` | [`CharacteristicProperties`](CharacteristicProperties) | The characteristic’s properties. |
 | `responseType` | [`typeof Response`](Response) | The characteristic’s default response type. Defaults to [`Response`](Response) itself. |
 | `_bluetoothCharacteristic` | [`BluetoothRemoteGATTCharacteristic`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTCharacteristic) | The original Web Bluetooth [`BluetoothRemoteGATTCharacteristic`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTCharacteristic). |
@@ -46,7 +46,7 @@ const characteristic = new Characteristic(
 | - | - | - |
 | `uuid` | `String` | The characteristic’s UUID. |
 | `value` | [`DataView`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DataView) | The characteristic’s cached value. See the [MDN documentation](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTCharacteristic/value) for details. |
-| `hasExpectedProperties` | `?Boolean` | Does the characteristic’s properties match the expected properties according to the characteristic’s description? `undefined` if there is no description. |
+| `hasExpectedProperties` | `Boolean` | Does the characteristic’s properties match the expected properties according to the characteristic’s description? |
 
 ## Functions
 

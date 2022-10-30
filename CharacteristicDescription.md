@@ -1,36 +1,37 @@
 # `CharacteristicDescription`
 
-- A class that describes a Bluetooth characteristic.
+- A class that represents a description of a Bluetooth characteristic.
 
 ## Construction
 
 ```js
 const characteristicDescription = new CharacteristicDescription(
-	name: String,
-	identifier: String,
-	type: Service,
-	uuid: String | Number,
-	descriptors: DescriptorDescription[][,
-	expectedIndicators: String]
+	uuid: String | Number[,
+	identifier: ?String = null,
+	name: String = "Unspecified Characteristic",
+	type: typeof Characteristic = Characteristic,
+	descriptors: DescriptorDescription[] = [],
+	expectedIndicators: ?String = null]
 )
 ```
 - **Parameters**
-	- **`name: String`**: The characteristic’s name.
-	- **`identifier: String`**: The characteristic’s identifier.
-	- **[`type: Characteristic`](Characteristic)**: The [`Characteristic`](Characteristic) type that represents the characteristic. Usually a class that extends [`Characteristic`](Characteristic).
-	- **`uuid: String | Number`**: The service’s UUID (`String`), UUID alias (`Number`) or [recognized standard name](https://www.bluetooth.com/specifications/assigned-numbers/) (`String`).
-	- **[`descriptors: DescriptorDescription[]`](DescriptorDescription)**: The descriptions for the characteristic’s descriptors.
-	- (Optional) **`expectedIndicators: String`**: The characteristic’s expected indicators in the format of the [`CharacteristicProperties`’s String Representation](CharacteristicProperties#string-representation).
+    - **`uuid: String | Number`**: The described characteristic’s UUID (`String`), UUID alias (`Number`) or [recognized standard name](https://www.bluetooth.com/specifications/assigned-numbers/) (`String`).
+	- (Optional) **`identifier: ?String = null`**: The described characteristic’s identifer. `null` if there is none.
+	- (Optional) **`name: String = "Unspecified Characteristic"`**: The described characteristic’s name.
+	- (Optional) **[`type: typeof Characteristic = Characteristic`](Characteristic)**: The [`Characteristic`](Characteristic) type that represents the described characteristic. Usually a class that extends [`Characteristic`](Characteristic).
+	- (Optional) **[`descriptors: DescriptorDescription[] = []`](DescriptorDescription)**: The descriptions for the described characteristic’s descriptors.
+	- (Optional) **`expectedIndicators: ?String = null`**: The described characteristic’s expected indicators in the format of the [`CharacteristicProperties`’s String Representation](CharacteristicProperties#string-representation). `null` if there are no expected indicators.
 
 ## Properties
 
 | Name | Type | Description |
 | - | - | - |
-| `name` | `String` | The characteristic’s name. |
-| `type` | [`Characteristic`](Characteristic) | The [`Characteristic`](Characteristic) type that represents the characteristic. |
-| `uuid` | `String` or `Number` | The characteristic’s UUID (`String`), UUID alias (`Number`) or [recognized standard name](https://www.bluetooth.com/specifications/assigned-numbers/) (`String`). |
-| `descriptors` | [`DescriptorDescription[]`](DescriptorDescription) | The descriptions for the characteristic’s descriptors. |
-| `expectedIndicators` | `?String` | The characteristic’s expected indicators in the format of the [`CharacteristicProperties`’s String Representation](CharacteristicProperties#string-representation). `undefined` if not specified. |
+| `uuid` | `String` or `Number` | The described characteristic’s UUID (`String`), UUID alias (`Number`) or [recognized standard name](https://www.bluetooth.com/specifications/assigned-numbers/) (`String`). |
+| `identifier` | `?String` | The described characteristic’s identifier. `null` if it has none. |
+| `name` | `String` | The described characteristic’s name. |
+| `type` | [`typeof Characteristic`](Characteristic) | The [`Characteristic`](Characteristic) type that represents the described characteristic. |
+| `descriptors` | [`DescriptorDescription[]`](DescriptorDescription) | The descriptions for the described characteristic’s descriptors. |
+| `expectedIndicators` | `?String` | The described characteristic’s expected indicators in the format of the [`CharacteristicProperties`’s String Representation](CharacteristicProperties#string-representation). `null` if there are no expected indicators. |
 
 ## Usage examples
 
@@ -38,10 +39,10 @@ const characteristicDescription = new CharacteristicDescription(
 
 ```js
 const characteristicDescription = new CharacteristicDescription(
-	"Battery Level Characteristic",
-	"batteryLevelCharacteristic",
-	BatteryLevelCharacteristic, // extends Characteristic
 	0x2A19,
+	"batteryLevelCharacteristic",
+	"Battery Level Characteristic",
+	BatteryLevelCharacteristic, // extends Characteristic
 	[], // No descriptors
 	"R--N" // R = Readable, N = Notifiable
 )

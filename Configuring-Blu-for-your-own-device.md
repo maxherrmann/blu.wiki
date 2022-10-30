@@ -76,16 +76,16 @@ const {
 export default [
 	// Services that our device implements …
 	new ServiceDescription(
-		"Button Service", // Service name
-		"buttonService", // Service identifier
-		Service, // Service class (generic `Service` for now)
 		"e95d9882-251d-470a-a062-fa1922dfa9a8", // Service UUID
+		"buttonService", // Service identifier
+		"Button Service", // Service name
+		Service, // Service class (generic `Service` for now)
 		[
 			new CharacteristicDescription(
-				"Button State Characteristic", // Characteristic name
-				"buttonStateCharacteristic", // Characteristic identifier
-				Characteristic, // Characteristic class (generic `Characteristic` for now)
 				"e95dda90-251d-470a-a062-fa1922dfa9a8", // Characteristic UUID
+				"buttonStateCharacteristic", // Characteristic identifier
+				"Button State Characteristic", // Characteristic name
+				Characteristic, // Characteristic class (generic `Characteristic` for now)
 				[
 					// Descriptors that this characteristic implements …
 				],
@@ -293,16 +293,16 @@ import ButtonStateCharacteristic from "./services/button/characteristics/buttonS
 
 export default [
 	new ServiceDescription(
-		"Button Service",
-		"buttonService",
-		ButtonService, // Use `ButtonService` instead of `Service`
 		"e95d9882-251d-470a-a062-fa1922dfa9a8",
+		"buttonService",
+		"Button Service",
+		ButtonService, // Use `ButtonService` instead of `Service`
 		[
 			new CharacteristicDescription(
-				"Button State Characteristic",
-				"buttonStateCharacteristic",
-				ButtonStateCharacteristic, // Use `ButtonStateCharacteristic` instead of `Characteristic`
 				"e95dda90-251d-470a-a062-fa1922dfa9a8",
+				"buttonStateCharacteristic",
+				"Button State Characteristic",
+				ButtonStateCharacteristic, // Use `ButtonStateCharacteristic` instead of `Characteristic`
 				[],
 				"R--N"
 			)

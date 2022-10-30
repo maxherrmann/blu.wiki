@@ -1,30 +1,31 @@
 # `DescriptorDescription`
 
-- A class that describes a Bluetooth descriptor.
+- A class that represents a description of a Bluetooth descriptor.
 
 ## Construction
 
 ```js
 const descriptorDescription = new DescriptorDescription(
-	name: String,
-	identifier: String,
-	type: Descriptor,
-	uuid: String | Number
+	uuid: String | Number[,
+	identifier: ?String = null,
+	name: String = "Unspecified Descriptor",
+	type: typeof Descriptor = Descriptor]
 )
 ```
 - **Parameters**
-	- **`name: String`**: The descriptor’s name.
-	- **`identifier: String`**: The descriptor’s identifier.
-	- **[`type: Descriptor`](Descriptor)**: The [`Descriptor`](Descriptor) type that represents the descriptor. Usually a class that extends [`Descriptor`](Descriptor).
-	- **`uuid: String | Number`**: The descriptor’s UUID (`String`), UUID alias (`Number`) or [recognized standard name](https://www.bluetooth.com/specifications/assigned-numbers/) (`String`).
+	- **`uuid: String | Number`**: The described descriptor’s UUID (`String`), UUID alias (`Number`) or [recognized standard name](https://www.bluetooth.com/specifications/assigned-numbers/) (`String`).
+	- (Optional) **`identifier: ?String = null`**: The described descriptor’s identifier `null` if there is none.
+    - (Optional) **`name: String = "Unspecified Descriptor"`**: The described descriptor’s name.
+	- (Optional) **[`type: typeof Descriptor = Descriptor`](Descriptor)**: The [`Descriptor`](Descriptor) type that represents the described descriptor. Usually a class that extends [`Descriptor`](Descriptor).
 
 ## Properties
 
 | Name | Type | Description |
 | - | - | - |
-| `name` | `String` | The descriptor’s name. |
-| `type` | [`Descriptor`](Descriptor) | The [`Descriptor`](Descriptor) type that represents the descriptor. |
-| `uuid` | `String` or `Number` | The descriptor’s UUID (`String`), UUID alias (`Number`) or [recognized standard name](https://www.bluetooth.com/specifications/assigned-numbers/) (`String`). |
+| `uuid` | `String` or `Number` | The described descriptor’s UUID (`String`), UUID alias (`Number`) or [recognized standard name](https://www.bluetooth.com/specifications/assigned-numbers/) (`String`). |
+| `identifier` | `?String` | The described descriptor’s identifier. `null` if it has none. |
+| `name` | `String` | The described descriptor’s name. |
+| `type` | [`typeof Descriptor`](Descriptor) | The [`Descriptor`](Descriptor) type that represents the described descriptor. |
 
 ## Usage examples
 
@@ -32,9 +33,9 @@ const descriptorDescription = new DescriptorDescription(
 
 ```js
 const descriptorDescription = new DescriptorDescription(
-	"Client Characteristic Configuration Descriptor",
+	0x2902,
 	"clientCharacteristicConfigurationDescriptor",
-	ClientCharacteristicConfigurationDescriptor, // extends Descriptor
-	0x2902
+	"Client Characteristic Configuration Descriptor",
+	ClientCharacteristicConfigurationDescriptor // extends Descriptor
 )
 ```

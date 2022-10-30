@@ -7,14 +7,14 @@
 ```js
 const service = new Service(
 	device: Device,
-	bluetoothService: BluetoothRemoteGATTService[,
-	description: ServiceDescription]
+	bluetoothService: BluetoothRemoteGATTService,
+	description: ServiceDescription
 )
 ```
 - **Parameters**
 	- **[`device: Device`](Device)**: The device that is associated with this service.
 	- **[`bluetoothService: BluetoothRemoteGATTService`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTService)**: The original Web Bluetooth [`BluetoothRemoteGATTService`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTService).
-	- (Optional) **[`description: ServiceDescription`](ServiceDescription)**: The service’s description. Can be omitted when there is no description.
+	- **[`description: ServiceDescription`](ServiceDescription)**: The service’s description.
 
 ## Extends
 
@@ -25,7 +25,7 @@ const service = new Service(
 | Name | Type | Description |
 | - | - | - |
 | `device` | [`Device`](Device) | The device that is associated with this service. |
-| `description` | [`?ServiceDescription`](ServiceDescription) | The service’s description. `undefined` if there is no description. |
+| `description` | [`ServiceDescription`](ServiceDescription) | The service’s description. |
 | `characteristics` | [`Characteristic[]`](Characteristic) | The service’s characteristics that have been discovered. |
 | `_bluetoothService` | [`BluetoothRemoteGATTService`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTService) | The original Web Bluetooth [`BluetoothRemoteGATTService`](https://developer.mozilla.org/en-US/docs/Web/API/BluetoothRemoteGATTService). |
 
