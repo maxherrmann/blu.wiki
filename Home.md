@@ -1,31 +1,12 @@
-<img src="https://max-herrmann.com/deploy/blu/blu-api_logo.png?0" height="100" alt="Blu API">
+<h2 align="center">Blu Documentation</h2>
 
-## Blu API Reference
+<p align="center">
+    <a href="https://github.com/maxherrmann/blu/wiki/blu">
+        <img src="https://max-herrmann.com/deploy/blu/blu-api_logo.png?0" height="50" alt="Blu API Reference"><br>
+        <b>➡ Open Blu API reference ⬅</b>
+    </a>
+</p>
 
-### Exports
-- [`bluetooth`](bluetooth)
-- [`configuration`](configuration)
-- [`logger`](logger)
-- [`scanner`](scanner)
-### Classes
-#### Device
-- [`Device`](Device)
-#### Service
-- [`Service`](Service)
-- [`ServiceDescription`](ServiceDescription)
-#### Characteristic
-- [`Characteristic`](Characteristic)
-- [`CharacteristicDescription`](CharacteristicDescription)
-- [`CharacteristicProperties`](CharacteristicProperties)
-#### Descriptor
-- [`Descriptor`](Descriptor)
-- [`DescriptorDescription`](DescriptorDescription)
-#### Operations
-- [`Request`](Request)
-- [`Response`](Response)
-#### Utilities
-- [`EventEmitter`](EventEmitter)
-- [`BluError`](BluError)
+### Guides
 
-## Guides
-- [Configuring Blu for your own device](Configuring-Blu-for-your-own-device)
+-   [**How to implement your own device with Blu**](How-to-implement-your-own-device-with-Blu)
