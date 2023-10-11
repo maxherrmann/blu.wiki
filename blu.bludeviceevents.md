@@ -19,7 +19,6 @@ export interface BluDeviceEvents extends BluEvents
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
 |  ["connection-lost"](./blu.bludeviceevents._connection-lost_) |  | () =&gt; void | The device's connection has been lost. |
-|  [advertised](./blu.bludeviceevents.advertised) |  | (event: BluetoothAdvertisingEvent) =&gt; void | An advertisement has been received for this device. |
 |  [connected](./blu.bludeviceevents.connected) |  | () =&gt; void | The device has been connected. |
 |  [disconnected](./blu.bludeviceevents.disconnected) |  | () =&gt; void | The device has been disconnected. |
 

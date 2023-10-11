@@ -16,3 +16,15 @@ configuration: BluConfiguration
 
 Handles everything related to the configuration of the Blu framework.
 
+\*\*Default configuration\*\*
+
+- `scannerConfig`<!-- -->: `{ acceptAllDevices: true }`
+
+- `deviceType`<!-- -->: [BluDevice](./blu.bludevice)
+
+- `deviceProtocolMatching`<!-- -->: `"default"`
+
+- `autoEnableNotifications`<!-- -->: `true`
+
+- `dataTransferLogging`<!-- -->: `false`
+

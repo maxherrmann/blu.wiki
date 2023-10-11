@@ -26,6 +26,6 @@ Meant to be extended to implement custom properties.
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [data](./blu.blurequest.data) | <code>readonly</code> | DataView | The request's raw data. |
+|  [data](./blu.blurequest.data) | <code>readonly</code> | BufferSource | The request's raw data. |
 |  [responseType](./blu.blurequest.responsetype) | <code>readonly</code> | typeof [BluResponse](./blu.bluresponse) | The request's response type. |
 

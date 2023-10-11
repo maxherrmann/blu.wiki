@@ -9,14 +9,14 @@ Construct a request.
 **Signature:**
 
 ```typescript
-constructor(data: DataView);
+constructor(data: BufferSource);
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  data | DataView | The data to be sent with this request. |
+|  data | BufferSource | The data to be sent with this request. |
 
 ## Exceptions
 

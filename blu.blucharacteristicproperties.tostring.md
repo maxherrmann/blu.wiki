@@ -17,7 +17,7 @@ string
 
 ## Remarks
 
-Indicators:
+\*\*Indicators\*\*
 
 1. `R`<!-- -->: Read
 
@@ -29,7 +29,7 @@ Indicators:
 
 Missing capabilities are represented by `-`<!-- -->.
 
-## Example
+\*\*Examples\*\*
 
 1. `"RW-N"`<!-- -->: Represents a characteristic that is readable, writable and notifiable.
 

@@ -10,5 +10,5 @@ The request's raw data.
 
 ```typescript
 /** @sealed */
-readonly data: DataView;
+readonly data: BufferSource;
 ```
