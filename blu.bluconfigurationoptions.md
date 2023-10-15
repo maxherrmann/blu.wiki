@@ -17,8 +17,9 @@ export interface BluConfigurationOptions
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [autoEnableNotifications?](./blu.bluconfigurationoptions.autoenablenotifications) |  | boolean | _(Optional)_ Automatically listen to notifiable characteristics? |
+|  [autoEnableNotifications?](./blu.bluconfigurationoptions.autoenablenotifications) |  | boolean \| string\[\] | _(Optional)_ Automatically listen to notifiable characteristics? |
 |  [dataTransferLogging?](./blu.bluconfigurationoptions.datatransferlogging) |  | boolean | _(Optional)_ Enable data transfer logging? |
+|  [deviceConnectionTimeout?](./blu.bluconfigurationoptions.deviceconnectiontimeout) |  | number \| false | _(Optional)_ The time to wait for a device connection to be established in milliseconds before a connection attempt with [BluDevice.connect()](./blu.bludevice.connect) fails. |
 |  [deviceProtocolMatching?](./blu.bluconfigurationoptions.deviceprotocolmatching) |  | "default" \| "minimal" \| "off" | _(Optional)_ A device protocol matching type. |
 |  [deviceType?](./blu.bluconfigurationoptions.devicetype) |  | typeof [BluDevice](./blu.bludevice) | _(Optional)_ A device type. |
 |  [scannerConfig?](./blu.bluconfigurationoptions.scannerconfig) |  | { filters: { name?: string \| undefined; namePrefix?: string \| undefined; services?: (string \| number)\[\] \| undefined; manufacturerData?: { companyIdentifier: number; dataPrefix?: BufferSource \| undefined; mask?: BufferSource \| undefined; }\[\] \| undefined; serviceData?: { service: string \| number; dataPrefix?: BufferSource \| undefined; mask?: BufferSource \| undefined; }\[\] \| undefined; }\[\]; optionalServices?: (string \| number)\[\] \| undefined; optionalManufacturerData?: number\[\] \| undefined; } \| { acceptAllDevices: boolean; optionalServices?: (string \| number)\[\] \| undefined; optionalManufacturerData?: number\[\] \| undefined; } | _(Optional)_ A device scanner configuration. |

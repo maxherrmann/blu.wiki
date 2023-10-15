@@ -24,5 +24,5 @@ A [BluDeviceConnectionError](./blu.bludeviceconnectionerror) when the connection
 
 ## Remarks
 
-Connection time depends on the protocol size, as well as the time it takes to settle all `beforeReady` tasks across the protocol.
+Connection time depends on the protocol size, as well as the time it takes to settle all `beforeReady` tasks across the protocol. Connection may time out, depending on the active [configuration](./blu.configuration) (see [\`deviceConnectionTimeout\` option](./blu.bluconfigurationoptions.deviceconnectiontimeout)<!-- -->).
 

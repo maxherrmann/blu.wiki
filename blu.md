@@ -18,12 +18,14 @@ Blu: The type-safe framework for interacting with Bluetooth Low Energy devices f
 |  [BluCharacteristicProperties](./blu.blucharacteristicproperties) | Properties of a characteristic. |
 |  [BluConfiguration](./blu.bluconfiguration) | Configuration for Blu. |
 |  [BluConfigurationError](./blu.bluconfigurationerror) | Configuration error. |
+|  [BluConverter](./blu.bluconverter) | Data converter. |
 |  [BluDescriptionConstructionError](./blu.bludescriptionconstructionerror) | Description construction error. |
 |  [BluDescriptor](./blu.bludescriptor) | Bluetooth descriptor. |
 |  [BluDescriptorDescription](./blu.bludescriptordescription) | Description for a Bluetooth descriptor. |
 |  [BluDescriptorOperationError](./blu.bludescriptoroperationerror) | Description operation error. |
 |  [BluDevice](./blu.bludevice) | Bluetooth device. |
 |  [BluDeviceConnectionError](./blu.bludeviceconnectionerror) | Device connection error. |
+|  [BluDeviceConnectionTimeoutError](./blu.bludeviceconnectiontimeouterror) | Device connection timeout error. |
 |  [BluDeviceConstructionError](./blu.bludeviceconstructionerror) | Device construction error. |
 |  [BluDeviceProtocolDiscoveryError](./blu.bludeviceprotocoldiscoveryerror) | Device protocol discovery error. |
 |  [BluDeviceProtocolMatchingError](./blu.bludeviceprotocolmatchingerror) | Device protocol matching error. |
@@ -62,6 +64,7 @@ Blu: The type-safe framework for interacting with Bluetooth Low Energy devices f
 |  [\_default](./blu._default) | Blu's default export. |
 |  [bluetooth](./blu.bluetooth) | Blu's global Bluetooth handler. |
 |  [configuration](./blu.configuration) | Blu's global configuration. |
+|  [convert](./blu.convert) | Blu's global data converter. |
 |  [eventEmitter](./blu.eventemitter) | Blu's event emitter base. |
 |  [logger](./blu.logger) | Blu's global logger. |
 |  [scanner](./blu.scanner) | Blu's global Bluetooth device scanner. |

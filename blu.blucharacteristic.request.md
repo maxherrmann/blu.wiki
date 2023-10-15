@@ -10,7 +10,7 @@ Send a request to the characteristic.
 
 ```typescript
 /** @sealed */
-request(request: BluRequest, timeout?: number): Promise<BluResponse>;
+request<ResponseType extends BluResponse = BluResponse>(request: BluRequest, timeout?: number): Promise<ResponseType>;
 ```
 
 ## Parameters
@@ -22,7 +22,7 @@ request(request: BluRequest, timeout?: number): Promise<BluResponse>;
 
 **Returns:**
 
-Promise&lt;[BluResponse](./blu.bluresponse)<!-- -->&gt;
+Promise&lt;ResponseType&gt;
 
 A `Promise` that resolves with a [BluResponse](./blu.bluresponse) of the given [BluRequest.responseType](./blu.blurequest.responsetype)<!-- -->.
 

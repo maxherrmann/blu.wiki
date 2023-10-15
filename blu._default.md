@@ -12,6 +12,7 @@ Blu's default export.
 _default: {
     bluetooth: import("./bluetooth").BluBluetooth;
     configuration: import("./configuration").BluConfiguration;
+    convert: import("./converter").BluConverter;
     logger: import("./logger").BluLogger;
     scanner: import("./scanner").BluScanner;
     version: string;

@@ -14,7 +14,7 @@ deviceProtocolMatching?: "default" | "minimal" | "off";
 
 ## Remarks
 
-Instructs Blu how to handle discrepancies between the expected and actual Bluetooth protocols of devices when trying to connect them. The expected Bluetooth protocol is inferred from the [BluDevice.protocol](./blu.bludevice.protocol) of the [BluConfigurationOptions.deviceType](./blu.bluconfigurationoptions.devicetype) protocol that was configured.
+Will be evaluated during protocol discovery, when connecting new devices. Instructs Blu how to handle discrepancies between the expected and actual Bluetooth protocols of devices when trying to connect them. The expected Bluetooth protocol is inferred from the [BluDevice.protocol](./blu.bludevice.protocol) of the configured [BluConfigurationOptions.deviceType](./blu.bluconfigurationoptions.devicetype)<!-- -->.
 
 \*\*Available matching types\*\*
 

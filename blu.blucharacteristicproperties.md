@@ -23,7 +23,7 @@ export declare class BluCharacteristicProperties
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [isListening?](./blu.blucharacteristicproperties.islistening) |  | boolean | _(Optional)_ Is the characteristic currently listening to notifications? |
+|  [isListening?](./blu.blucharacteristicproperties.islistening) |  | boolean | _(Optional)_ Is the characteristic currently listening for notifications? |
 |  [notify](./blu.blucharacteristicproperties.notify) | <code>readonly</code> | boolean | Has the characteristic the "Notify" capability? |
 |  [read](./blu.blucharacteristicproperties.read) | <code>readonly</code> | boolean | Has the characteristic the "Read" capability? |
 |  [write](./blu.blucharacteristicproperties.write) | <code>readonly</code> | boolean | Has the characteristic the "Write" capability? |

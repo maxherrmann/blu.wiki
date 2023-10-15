@@ -10,7 +10,7 @@ Send multiple requests to the characteristic.
 
 ```typescript
 /** @sealed */
-requestAll(requests: BluRequest[], timeout?: number): Promise<BluResponse[]>;
+requestAll<ResponseTypes extends BluResponse[] = BluResponse[]>(requests: BluRequest[], timeout?: number): Promise<ResponseTypes>;
 ```
 
 ## Parameters
@@ -22,7 +22,7 @@ requestAll(requests: BluRequest[], timeout?: number): Promise<BluResponse[]>;
 
 **Returns:**
 
-Promise&lt;[BluResponse](./blu.bluresponse)<!-- -->\[\]&gt;
+Promise&lt;ResponseTypes&gt;
 
 A `Promise` that resolves with an array of [BluResponse](./blu.bluresponse)<!-- -->s of their respectively given [BluRequest.responseType](./blu.blurequest.responsetype)<!-- -->s. The order of responses matches the order of requests.
 

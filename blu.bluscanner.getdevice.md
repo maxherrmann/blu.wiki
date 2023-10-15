@@ -15,7 +15,7 @@ getDevice(): Promise<BluDevice>;
 
 Promise&lt;[BluDevice](./blu.bludevice)<!-- -->&gt;
 
-A `Promise` that resolves with the selected [BluDevice](./blu.bludevice) of the configured type. `null` if no device was selected or found.
+A `Promise` that resolves with the selected [device](./blu.bludevice) of the [\`deviceType\`](./blu.bluconfigurationoptions.devicetype) from the active [configuration](./blu.configuration)<!-- -->. `null` if no device was selected or found.
 
 ## Exceptions
 
@@ -23,5 +23,5 @@ A [BluScannerError](./blu.bluscannererror) when something went wrong.
 
 ## Remarks
 
-Displays the browser's device chooser to the user, instructing them to pair a device.
+Displays the browser's device chooser to the user, instructing them to pair a device. Filters advertising devices according to the [\`scannerConfig\`](./blu.bluconfigurationoptions.scannerconfig) from the active [configuration](./blu.configuration)<!-- -->.
 

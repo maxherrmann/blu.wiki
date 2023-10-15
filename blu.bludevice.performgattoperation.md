@@ -23,7 +23,7 @@ performGATTOperation<ResultType>(operation: () => Promise<ResultType>): Promise<
 
 Promise&lt;ResultType&gt;
 
-The result of the GATT operation.
+A `Promise` that resolves with the result of the GATT operation.
 
 ## Exceptions
 

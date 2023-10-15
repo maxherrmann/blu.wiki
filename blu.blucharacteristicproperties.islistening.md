@@ -4,7 +4,7 @@
 
 ## BluCharacteristicProperties.isListening property
 
-Is the characteristic currently listening to notifications?
+Is the characteristic currently listening for notifications?
 
 **Signature:**
 

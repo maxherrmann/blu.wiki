@@ -9,10 +9,10 @@ Automatically listen to notifiable characteristics?
 **Signature:**
 
 ```typescript
-autoEnableNotifications?: boolean;
+autoEnableNotifications?: boolean | string[];
 ```
 
 ## Remarks
 
-If `false`<!-- -->, notifications have to be manually "enabled" by invoking [BluCharacteristic.startListeningForNotifications()](./blu.blucharacteristic.startlisteningfornotifications)<!-- -->.
+Will be evaluated during protocol discovery, when connecting new devices. Can be a `boolean` value or an array of [characteristic identifiers](./blu.bluprotocoldescription.identifier)<!-- -->. If `false`<!-- -->, notifications have to be manually "enabled" for each characteristic by invoking [BluCharacteristic.startListeningForNotifications()](./blu.blucharacteristic.startlisteningfornotifications)<!-- -->.
 
