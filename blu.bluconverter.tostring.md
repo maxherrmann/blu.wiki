@@ -9,14 +9,14 @@ Convert data to a string.
 **Signature:**
 
 ```typescript
-toString(data?: ArrayBuffer | ArrayBufferView): string;
+toString(data: ArrayBuffer | ArrayBufferView): string;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  data | ArrayBuffer \| ArrayBufferView | _(Optional)_ The data. |
+|  data | ArrayBuffer \| ArrayBufferView | The data. |
 
 **Returns:**
 

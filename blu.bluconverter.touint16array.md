@@ -9,14 +9,14 @@ Convert data to an `Uint16Array`<!-- -->.
 **Signature:**
 
 ```typescript
-toUint16Array(...data: number[]): Uint16Array;
+toUint16Array(data: number[] | number): Uint16Array;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  data | number\[\] | The data. |
+|  data | number\[\] \| number | The data. |
 
 **Returns:**
 

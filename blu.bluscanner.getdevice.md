@@ -9,11 +9,11 @@ Get a Bluetooth device.
 **Signature:**
 
 ```typescript
-getDevice(): Promise<BluDevice>;
+getDevice<DeviceType extends BluDevice = BluDevice>(): Promise<DeviceType | null>;
 ```
 **Returns:**
 
-Promise&lt;[BluDevice](./blu.bludevice)<!-- -->&gt;
+Promise&lt;DeviceType \| null&gt;
 
 A `Promise` that resolves with the selected [device](./blu.bludevice) of the [\`deviceType\`](./blu.bluconfigurationoptions.devicetype) from the active [configuration](./blu.configuration)<!-- -->. `null` if no device was selected or found.
 

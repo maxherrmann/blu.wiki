@@ -9,14 +9,14 @@ Convert data to an `BigUint64Array`<!-- -->.
 **Signature:**
 
 ```typescript
-toBigUint64Array(...data: bigint[]): BigUint64Array;
+toBigUint64Array(data: bigint[] | bigint): BigUint64Array;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  data | bigint\[\] | The data. |
+|  data | bigint\[\] \| bigint | The data. |
 
 **Returns:**
 

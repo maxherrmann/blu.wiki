@@ -9,14 +9,14 @@ Convert data to an `Int8Array`<!-- -->.
 **Signature:**
 
 ```typescript
-toInt8Array(...data: number[]): Int8Array;
+toInt8Array(data: number[] | number): Int8Array;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  data | number\[\] | The data. |
+|  data | number\[\] \| number | The data. |
 
 **Returns:**
 

@@ -9,14 +9,14 @@ Convert data to an `Float64Array`<!-- -->.
 **Signature:**
 
 ```typescript
-toFloat64Array(...data: number[]): Float64Array;
+toFloat64Array(data: number[] | number): Float64Array;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  data | number\[\] | The data. |
+|  data | number\[\] \| number | The data. |
 
 **Returns:**
 

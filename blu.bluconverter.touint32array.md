@@ -9,14 +9,14 @@ Convert data to an `Uint32Array`<!-- -->.
 **Signature:**
 
 ```typescript
-toUint32Array(...data: number[]): Uint32Array;
+toUint32Array(data: number[] | number): Uint32Array;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  data | number\[\] | The data. |
+|  data | number\[\] \| number | The data. |
 
 **Returns:**
 

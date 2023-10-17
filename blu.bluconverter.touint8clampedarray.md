@@ -9,14 +9,14 @@ Convert data to an `Uint8ClampedArray`<!-- -->.
 **Signature:**
 
 ```typescript
-toUint8ClampedArray(...data: number[]): Uint8ClampedArray;
+toUint8ClampedArray(data: number[] | number): Uint8ClampedArray;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  data | number\[\] | The data. |
+|  data | number\[\] \| number | The data. |
 
 **Returns:**
 

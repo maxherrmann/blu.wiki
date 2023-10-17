@@ -9,14 +9,14 @@ Convert data to an `Float32Array`<!-- -->.
 **Signature:**
 
 ```typescript
-toFloat32Array(...data: number[]): Float32Array;
+toFloat32Array(data: number[] | number): Float32Array;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  data | number\[\] | The data. |
+|  data | number\[\] \| number | The data. |
 
 **Returns:**
 
