@@ -10,7 +10,7 @@ Perform a GATT operation on this device.
 
 ```typescript
 /** @sealed */
-performGATTOperation<ResultType>(operation: () => Promise<ResultType>): Promise<ResultType>;
+performGATTOperation<ResultType>(operation: () => Promise<ResultType>): Promise<unknown>;
 ```
 
 ## Parameters
@@ -21,7 +21,7 @@ performGATTOperation<ResultType>(operation: () => Promise<ResultType>): Promise<
 
 **Returns:**
 
-Promise&lt;ResultType&gt;
+Promise&lt;unknown&gt;
 
 A `Promise` that resolves with the result of the GATT operation.
 
@@ -33,5 +33,5 @@ A [BluGATTOperationError](./blu.blugattoperationerror) when the GATT operation f
 
 ## Remarks
 
-Queues the GATT operation and waits for it to resolve.
+Queues the GATT operation and waits for it to resolve. A GATT operation times out when it takes more than 5000 milliseconds.
 

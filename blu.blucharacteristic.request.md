@@ -18,7 +18,7 @@ request<ResponseType extends BluResponse = BluResponse>(request: BluRequest, tim
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 |  request | [BluRequest](./blu.blurequest) | The request. |
-|  timeout | number | _(Optional)_ The time to wait for an answer (a notification) in milliseconds before the request fails. Defaults to 5000 ms. |
+|  timeout | number | _(Optional)_ The time to wait for an answer (a notification) in milliseconds before the request fails. Defaults to 5000 milliseconds. |
 
 **Returns:**
 

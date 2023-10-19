@@ -18,7 +18,7 @@ requestAll<ResponseTypes extends BluResponse[] = BluResponse[]>(requests: BluReq
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 |  requests | [BluRequest](./blu.blurequest)<!-- -->\[\] | The requests. |
-|  timeout | number | _(Optional)_ The time to wait for each answer (notification) in milliseconds before the respective request fails. Defaults to 5000 ms. |
+|  timeout | number | _(Optional)_ The time to wait for each answer (notification) in milliseconds before the respective request fails. Defaults to 5000 milliseconds. |
 
 **Returns:**
 
