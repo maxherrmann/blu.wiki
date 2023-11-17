@@ -18,7 +18,7 @@ void
 
 ## Exceptions
 
-A [DeviceOperationError](./blu.deviceoperationerror) when disconnecting is not possible.
+A [BluDeviceOperationError](./blu.bludeviceoperationerror) when disconnecting is not possible.
 
 A [BluDeviceConnectionError](./blu.bludeviceconnectionerror) when the disconnection attempt failed.
 

@@ -13,6 +13,7 @@ Blu: The type-safe framework for interacting with Bluetooth Low Energy devices f
 |  [BluBluetooth](./blu.blubluetooth) | Bluetooth handler. |
 |  [BluCharacteristic](./blu.blucharacteristic) | Bluetooth characteristic. |
 |  [BluCharacteristicDescription](./blu.blucharacteristicdescription) | Description for a Bluetooth characteristic. |
+|  [BluCharacteristicError](./blu.blucharacteristicerror) | Characteristic error. |
 |  [BluCharacteristicNotificationTimeoutError](./blu.blucharacteristicnotificationtimeouterror) | Characteristic notification timeout error. |
 |  [BluCharacteristicOperationError](./blu.blucharacteristicoperationerror) | Characteristic operation error. |
 |  [BluCharacteristicProperties](./blu.blucharacteristicproperties) | Properties of a characteristic. |
@@ -22,13 +23,19 @@ Blu: The type-safe framework for interacting with Bluetooth Low Energy devices f
 |  [BluDescriptionConstructionError](./blu.bludescriptionconstructionerror) | Description construction error. |
 |  [BluDescriptor](./blu.bludescriptor) | Bluetooth descriptor. |
 |  [BluDescriptorDescription](./blu.bludescriptordescription) | Description for a Bluetooth descriptor. |
-|  [BluDescriptorOperationError](./blu.bludescriptoroperationerror) | Description operation error. |
+|  [BluDescriptorError](./blu.bludescriptorerror) | Descriptor error. |
+|  [BluDescriptorOperationError](./blu.bludescriptoroperationerror) | Descriptor operation error. |
 |  [BluDevice](./blu.bludevice) | Bluetooth device. |
+|  [BluDeviceAdvertisement](./blu.bludeviceadvertisement) | Bluetooth device advertisement. |
+|  [BluDeviceAdvertisementReportingError](./blu.bludeviceadvertisementreportingerror) | Device advertisement reporting error. |
 |  [BluDeviceConnectionError](./blu.bludeviceconnectionerror) | Device connection error. |
 |  [BluDeviceConnectionTimeoutError](./blu.bludeviceconnectiontimeouterror) | Device connection timeout error. |
 |  [BluDeviceConstructionError](./blu.bludeviceconstructionerror) | Device construction error. |
+|  [BluDeviceError](./blu.bludeviceerror) | Device error. |
+|  [BluDeviceOperationError](./blu.bludeviceoperationerror) | Device operation error. |
 |  [BluDeviceProtocolDiscoveryError](./blu.bludeviceprotocoldiscoveryerror) | Device protocol discovery error. |
 |  [BluDeviceProtocolMatchingError](./blu.bludeviceprotocolmatchingerror) | Device protocol matching error. |
+|  [BluEnvironmentError](./blu.bluenvironmenterror) | Environment error. |
 |  [BluError](./blu.bluerror) | Generic Blu error. |
 |  [BluEventEmitter](./blu.blueventemitter) | Generic type-safe event emitter. |
 |  [BluGATTOperationError](./blu.blugattoperationerror) | GATT operation error. |
@@ -44,7 +51,6 @@ Blu: The type-safe framework for interacting with Bluetooth Low Energy devices f
 |  [BluScannerError](./blu.bluscannererror) | Scanner error. |
 |  [BluService](./blu.bluservice) | Bluetooth service. |
 |  [BluServiceDescription](./blu.bluservicedescription) | Description for a Bluetooth service. |
-|  [DeviceOperationError](./blu.deviceoperationerror) | Device operation error. |
 
 ## Interfaces
 

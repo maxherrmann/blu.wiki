@@ -4,25 +4,19 @@
 
 ## BluDescriptorOperationError class
 
-Description operation error.
+Descriptor operation error.
 
 **Signature:**
 
 ```typescript
 /** @sealed */
-export declare class BluDescriptorOperationError extends BluError 
+export declare class BluDescriptorOperationError extends BluDescriptorError 
 ```
-**Extends:** [BluError](./blu.bluerror)
+**Extends:** [BluDescriptorError](./blu.bludescriptorerror)
 
 ## Constructors
 
 |  Constructor | Modifiers | Description |
 |  --- | --- | --- |
 |  [(constructor)(descriptor, message, underlyingErrors)](./blu.bludescriptoroperationerror._constructor_) |  | Construct a descriptor operation error. |
-
-## Properties
-
-|  Property | Modifiers | Type | Description |
-|  --- | --- | --- | --- |
-|  [descriptor](./blu.bludescriptoroperationerror.descriptor) |  | [BluDescriptor](./blu.bludescriptor) | The descriptor that threw the error. |
 

@@ -10,19 +10,7 @@ Device connection error.
 
 ```typescript
 /** @sealed */
-export declare class BluDeviceConnectionError extends BluError 
+export declare class BluDeviceConnectionError extends BluDeviceError 
 ```
-**Extends:** [BluError](./blu.bluerror)
-
-## Constructors
-
-|  Constructor | Modifiers | Description |
-|  --- | --- | --- |
-|  [(constructor)(device, message, underlyingErrors)](./blu.bludeviceconnectionerror._constructor_) |  | Construct a device connection error. |
-
-## Properties
-
-|  Property | Modifiers | Type | Description |
-|  --- | --- | --- | --- |
-|  [device](./blu.bludeviceconnectionerror.device) |  | [BluDevice](./blu.bludevice) | The device that threw the error. |
+**Extends:** [BluDeviceError](./blu.bludeviceerror)
 

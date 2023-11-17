@@ -10,19 +10,7 @@ Device protocol matching error.
 
 ```typescript
 /** @sealed */
-export declare class BluDeviceProtocolMatchingError extends BluError 
+export declare class BluDeviceProtocolMatchingError extends BluDeviceError 
 ```
-**Extends:** [BluError](./blu.bluerror)
-
-## Constructors
-
-|  Constructor | Modifiers | Description |
-|  --- | --- | --- |
-|  [(constructor)(device, message, underlyingErrors)](./blu.bludeviceprotocolmatchingerror._constructor_) |  | Construct a device protocol matching error. |
-
-## Properties
-
-|  Property | Modifiers | Type | Description |
-|  --- | --- | --- | --- |
-|  [device](./blu.bludeviceprotocolmatchingerror.device) |  | [BluDevice](./blu.bludevice) | The device that threw the error. |
+**Extends:** [BluDeviceError](./blu.bludeviceerror)
 

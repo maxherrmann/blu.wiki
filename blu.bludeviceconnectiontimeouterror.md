@@ -10,7 +10,7 @@ Device connection timeout error.
 
 ```typescript
 /** @sealed */
-export declare class BluDeviceConnectionTimeoutError extends BluError 
+export declare class BluDeviceConnectionTimeoutError extends BluDeviceError 
 ```
-**Extends:** [BluError](./blu.bluerror)
+**Extends:** [BluDeviceError](./blu.bludeviceerror)
 

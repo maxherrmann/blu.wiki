@@ -18,4 +18,5 @@ export declare class BluScanner
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
 |  [getDevice()](./blu.bluscanner.getdevice) |  | Get a Bluetooth device. |
+|  [getPairedDevices()](./blu.bluscanner.getpaireddevices) |  | ⚠️ Get all paired Bluetooth devices. |
 

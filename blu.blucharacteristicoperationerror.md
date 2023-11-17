@@ -10,19 +10,13 @@ Characteristic operation error.
 
 ```typescript
 /** @sealed */
-export declare class BluCharacteristicOperationError extends BluError 
+export declare class BluCharacteristicOperationError extends BluCharacteristicError 
 ```
-**Extends:** [BluError](./blu.bluerror)
+**Extends:** [BluCharacteristicError](./blu.blucharacteristicerror)
 
 ## Constructors
 
 |  Constructor | Modifiers | Description |
 |  --- | --- | --- |
 |  [(constructor)(characteristic, message, underlyingErrors)](./blu.blucharacteristicoperationerror._constructor_) |  | Construct a characteristic operation error. |
-
-## Properties
-
-|  Property | Modifiers | Type | Description |
-|  --- | --- | --- | --- |
-|  [characteristic](./blu.blucharacteristicoperationerror.characteristic) | <code>readonly</code> | [BluCharacteristic](./blu.blucharacteristic) | The characteristic that threw the error. |
 

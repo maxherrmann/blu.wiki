@@ -9,29 +9,7 @@ A device scanner configuration.
 **Signature:**
 
 ```typescript
-scannerConfig?: {
-        filters: {
-            name?: string | undefined;
-            namePrefix?: string | undefined;
-            services?: (string | number)[] | undefined;
-            manufacturerData?: {
-                companyIdentifier: number;
-                dataPrefix?: BufferSource | undefined;
-                mask?: BufferSource | undefined;
-            }[] | undefined;
-            serviceData?: {
-                service: string | number;
-                dataPrefix?: BufferSource | undefined;
-                mask?: BufferSource | undefined;
-            }[] | undefined;
-        }[];
-        optionalServices?: (string | number)[] | undefined;
-        optionalManufacturerData?: number[] | undefined;
-    } | {
-        acceptAllDevices: boolean;
-        optionalServices?: (string | number)[] | undefined;
-        optionalManufacturerData?: number[] | undefined;
-    };
+scannerConfig?: RequestDeviceOptions;
 ```
 
 ## Remarks

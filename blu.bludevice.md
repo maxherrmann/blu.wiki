@@ -39,4 +39,6 @@ export default class BluDevice extends BluEventEmitter<BluDeviceEvents>
 |  [connect()](./blu.bludevice.connect) |  | Connect the device. |
 |  [disconnect()](./blu.bludevice.disconnect) |  | Disconnect the device. |
 |  [performGATTOperation(operation)](./blu.bludevice.performgattoperation) |  | Perform a GATT operation on this device. |
+|  [startReportingAdvertisements()](./blu.bludevice.startreportingadvertisements) |  | ⚠️ Start reporting advertisements. |
+|  [stopReportingAdvertisements()](./blu.bludevice.stopreportingadvertisements) |  | ⚠️ Stop reporting advertisements. |
 

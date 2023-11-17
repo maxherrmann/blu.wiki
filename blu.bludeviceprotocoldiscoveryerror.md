@@ -10,19 +10,7 @@ Device protocol discovery error.
 
 ```typescript
 /** @sealed */
-export declare class BluDeviceProtocolDiscoveryError extends BluError 
+export declare class BluDeviceProtocolDiscoveryError extends BluDeviceError 
 ```
-**Extends:** [BluError](./blu.bluerror)
-
-## Constructors
-
-|  Constructor | Modifiers | Description |
-|  --- | --- | --- |
-|  [(constructor)(device, message, underlyingErrors)](./blu.bludeviceprotocoldiscoveryerror._constructor_) |  | Construct a device protocol discovery error. |
-
-## Properties
-
-|  Property | Modifiers | Type | Description |
-|  --- | --- | --- | --- |
-|  [device](./blu.bludeviceprotocoldiscoveryerror.device) |  | [BluDevice](./blu.bludevice) | The device that threw the error. |
+**Extends:** [BluDeviceError](./blu.bludeviceerror)
 

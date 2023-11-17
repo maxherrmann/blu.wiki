@@ -18,8 +18,6 @@ Promise&lt;void&gt;
 
 ## Exceptions
 
-A [DeviceOperationError](./blu.deviceoperationerror) when connecting is not possible.
-
 A [BluDeviceConnectionError](./blu.bludeviceconnectionerror) when the connection attempt failed.
 
 ## Remarks

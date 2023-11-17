@@ -10,7 +10,7 @@ Device construction error.
 
 ```typescript
 /** @sealed */
-export declare class BluDeviceConstructionError extends BluError 
+export declare class BluDeviceConstructionError extends BluDeviceError 
 ```
-**Extends:** [BluError](./blu.bluerror)
+**Extends:** [BluDeviceError](./blu.bludeviceerror)
 
