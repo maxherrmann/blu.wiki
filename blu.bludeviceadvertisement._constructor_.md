@@ -9,7 +9,7 @@ Construct a Bluetooth device advertisement.
 **Signature:**
 
 ```typescript
-constructor(bluetoothAdvertisement: BluetoothAdvertisingEvent, deviceType: typeof BluDevice);
+constructor(bluetoothAdvertisement: BluetoothAdvertisingEvent, deviceType?: typeof BluDevice);
 ```
 
 ## Parameters
@@ -17,5 +17,5 @@ constructor(bluetoothAdvertisement: BluetoothAdvertisingEvent, deviceType: typeo
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 |  bluetoothAdvertisement | BluetoothAdvertisingEvent | The advertising event object from the [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API)<!-- -->. |
-|  deviceType | typeof [BluDevice](./blu.bludevice) | The type of device this advertisement belongs to. |
+|  deviceType | typeof [BluDevice](./blu.bludevice) | _(Optional)_ The type of device this advertisement belongs to. <code>undefined</code> when it is a generic device. |
 

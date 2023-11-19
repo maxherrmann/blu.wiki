@@ -18,7 +18,9 @@ Handles everything related to the configuration of the Blu framework.
 
 \*\*Default configuration\*\*
 
-- `scannerConfig`<!-- -->: `{ acceptAllDevices: true }`
+- `advertisementScannerConfig`<!-- -->: `{ acceptAllAdvertisements: true }`
+
+- `deviceScannerConfig`<!-- -->: `{ acceptAllDevices: true }`
 
 - `deviceType`<!-- -->: [BluDevice](./blu.bludevice)
 

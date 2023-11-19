@@ -9,5 +9,5 @@ The device this advertisement belongs to.
 **Signature:**
 
 ```typescript
-get device(): BluDevice;
+get device(): BluDevice | BluetoothDevice;
 ```

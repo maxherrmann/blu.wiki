@@ -4,15 +4,13 @@
 
 ## BluConfigurationOptions.scannerConfig property
 
-A device scanner configuration.
+> Warning: This API is now obsolete.
+> 
+> Please use [BluConfigurationOptions.deviceScannerConfig](./blu.bluconfigurationoptions.devicescannerconfig) instead.
+> 
 
 **Signature:**
 
 ```typescript
 scannerConfig?: RequestDeviceOptions;
 ```
-
-## Remarks
-
-You can find an explanation for each property in the [MDN documentation](https://developer.mozilla.org/en-US/docs/Web/API/Bluetooth/requestDevice#parameters)<!-- -->.
-

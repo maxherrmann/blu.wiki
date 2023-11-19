@@ -10,8 +10,9 @@ Scanner for Bluetooth devices.
 
 ```typescript
 /** @sealed */
-export declare class BluScanner 
+export declare class BluScanner extends BluEventEmitter<BluScannerEvents> 
 ```
+**Extends:** [BluEventEmitter](./blu.blueventemitter)<!-- -->&lt;[BluScannerEvents](./blu.bluscannerevents)<!-- -->&gt;
 
 ## Methods
 
@@ -19,4 +20,6 @@ export declare class BluScanner
 |  --- | --- | --- |
 |  [getDevice()](./blu.bluscanner.getdevice) |  | Get a Bluetooth device. |
 |  [getPairedDevices()](./blu.bluscanner.getpaireddevices) |  | ⚠️ Get all paired Bluetooth devices. |
+|  [startScanningForAdvertisements()](./blu.bluscanner.startscanningforadvertisements) |  | ⚠️ Start scanning for advertisements. |
+|  [stopScanningForAdvertisements()](./blu.bluscanner.stopscanningforadvertisements) |  | ⚠️ Stop scanning for advertisements. |
 

@@ -25,7 +25,7 @@ export default class BluDeviceAdvertisement
 |  --- | --- | --- | --- |
 |  [\_bluetoothAdvertisement](./blu.bludeviceadvertisement._bluetoothadvertisement) | <code>readonly</code> | BluetoothAdvertisingEvent | The advertisement's underlying [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API) advertising event object. |
 |  [appearance](./blu.bludeviceadvertisement.appearance) | <code>readonly</code> | { category: number; subcategory: number; } \| undefined | The device's advertised appearance. |
-|  [device](./blu.bludeviceadvertisement.device) | <code>readonly</code> | [BluDevice](./blu.bludevice) | The device this advertisement belongs to. |
+|  [device](./blu.bludeviceadvertisement.device) | <code>readonly</code> | [BluDevice](./blu.bludevice) \| BluetoothDevice | The device this advertisement belongs to. |
 |  [manufacturerData](./blu.bludeviceadvertisement.manufacturerdata) | <code>readonly</code> | BluetoothManufacturerData | The device's advertised manufacturer data. |
 |  [serviceData](./blu.bludeviceadvertisement.servicedata) | <code>readonly</code> | BluetoothServiceData | The device's advertised service data. |
 |  [serviceUuids](./blu.bludeviceadvertisement.serviceuuids) | <code>readonly</code> | BluetoothServiceUUID\[\] | The device's advertised Bluetooth service UUIDs. |

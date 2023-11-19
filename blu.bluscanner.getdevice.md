@@ -23,5 +23,5 @@ A [BluScannerError](./blu.bluscannererror) when something went wrong.
 
 ## Remarks
 
-Displays the browser's device chooser to the user, instructing them to pair a device. Filters advertising devices according to the [\`scannerConfig\`](./blu.bluconfigurationoptions.scannerconfig) from the active [configuration](./blu.configuration)<!-- -->.
+Displays the browser's device chooser to the user, instructing them to pair a device. Filters advertising devices according to the [\`deviceScannerConfig\`](./blu.bluconfigurationoptions.devicescannerconfig) from the active [configuration](./blu.configuration)<!-- -->.
 

@@ -49,6 +49,7 @@ Blu: The type-safe framework for interacting with Bluetooth Low Energy devices f
 |  [BluResponseConstructionError](./blu.bluresponseconstructionerror) | Response construction error. |
 |  [BluScanner](./blu.bluscanner) | Scanner for Bluetooth devices. |
 |  [BluScannerError](./blu.bluscannererror) | Scanner error. |
+|  [BluScannerOperationError](./blu.bluscanneroperationerror) | Scanner operation error. |
 |  [BluService](./blu.bluservice) | Bluetooth service. |
 |  [BluServiceDescription](./blu.bluservicedescription) | Description for a Bluetooth service. |
 
@@ -61,6 +62,7 @@ Blu: The type-safe framework for interacting with Bluetooth Low Energy devices f
 |  [BluConfigurationOptions](./blu.bluconfigurationoptions) | Configuration options. |
 |  [BluDescriptorEvents](./blu.bludescriptorevents) | Descriptor events. |
 |  [BluDeviceEvents](./blu.bludeviceevents) | Device events. |
+|  [BluScannerEvents](./blu.bluscannerevents) | Scanner events. |
 |  [BluServiceEvents](./blu.bluserviceevents) | Service events. |
 
 ## Variables

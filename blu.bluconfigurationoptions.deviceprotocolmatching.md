@@ -4,7 +4,7 @@
 
 ## BluConfigurationOptions.deviceProtocolMatching property
 
-A device protocol matching type.
+The device protocol matching type.
 
 **Signature:**
 

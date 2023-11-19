@@ -4,7 +4,7 @@
 
 ## BluConfigurationOptions.deviceType property
 
-A device type.
+The device type.
 
 **Signature:**
 
