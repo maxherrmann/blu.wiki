@@ -24,5 +24,4 @@ export interface BluConfigurationOptions
 |  [deviceProtocolMatching?](./blu.bluconfigurationoptions.deviceprotocolmatching) |  | "default" \| "minimal" \| "off" | _(Optional)_ The device protocol matching type. |
 |  [deviceScannerConfig?](./blu.bluconfigurationoptions.devicescannerconfig) |  | RequestDeviceOptions | _(Optional)_ The device scanner configuration. |
 |  [deviceType?](./blu.bluconfigurationoptions.devicetype) |  | typeof [BluDevice](./blu.bludevice) | _(Optional)_ The device type. |
-|  [scannerConfig?](./blu.bluconfigurationoptions.scannerconfig) |  | RequestDeviceOptions | _(Optional)_ |
 

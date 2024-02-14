@@ -4,11 +4,11 @@
 
 ## BluService.\_bluetoothService property
 
-The service's underlying [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API) object.
+The service's underlying Bluetooth interface endpoint.
 
 **Signature:**
 
 ```typescript
 /** @sealed */
-readonly _bluetoothService: BluetoothRemoteGATTService;
+readonly _bluetoothService: BluBluetoothRemoteGATTService;
 ```

@@ -4,15 +4,10 @@
 
 ## bluetooth variable
 
-Blu's global Bluetooth handler.
+Blu's global Bluetooth state handler.
 
 **Signature:**
 
 ```typescript
-bluetooth: BluBluetooth
+bluetooth: BluBluetoothState
 ```
-
-## Remarks
-
-Handles everything related to the state of Bluetooth.
-

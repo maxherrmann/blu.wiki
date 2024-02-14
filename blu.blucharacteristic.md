@@ -23,7 +23,7 @@ export default class BluCharacteristic extends BluEventEmitter<BluCharacteristic
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [\_bluetoothCharacteristic](./blu.blucharacteristic._bluetoothcharacteristic) | <code>readonly</code> | BluetoothRemoteGATTCharacteristic | The characteristic's underlying [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API) object. |
+|  [\_bluetoothCharacteristic](./blu.blucharacteristic._bluetoothcharacteristic) | <code>readonly</code> | [BluBluetoothRemoteGATTCharacteristic](./blu.blubluetoothremotegattcharacteristic) | The characteristic's underlying Bluetooth interface endpoint. |
 |  [description](./blu.blucharacteristic.description) | <code>readonly</code> | [BluCharacteristicDescription](./blu.blucharacteristicdescription) | The characteristic's description. |
 |  [descriptors](./blu.blucharacteristic.descriptors) | <code>readonly</code> | [BluDescriptor](./blu.bludescriptor)<!-- -->\[\] | The characteristic's discovered descriptors. |
 |  [hasExpectedProperties](./blu.blucharacteristic.hasexpectedproperties) | <code>readonly</code> | boolean | Has the characteristic all expected properties? |

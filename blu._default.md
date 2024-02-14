@@ -10,7 +10,7 @@ Blu's default export.
 
 ```typescript
 _default: {
-    bluetooth: import("./bluetooth").BluBluetooth;
+    bluetooth: import("./bluetoothState").BluBluetoothState;
     configuration: import("./configuration").BluConfiguration;
     convert: import("./converter").BluConverter;
     logger: import("./logger").BluLogger;

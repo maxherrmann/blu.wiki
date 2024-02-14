@@ -11,7 +11,7 @@ Construct a Bluetooth service.
 ```typescript
 constructor({ device, bluetoothService, description, }: {
         device: BluDevice;
-        bluetoothService: BluetoothRemoteGATTService;
+        bluetoothService: BluBluetoothRemoteGATTService;
         description: BluServiceDescription;
     });
 ```
@@ -20,5 +20,5 @@ constructor({ device, bluetoothService, description, }: {
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  { device, bluetoothService, description, } | { device: [BluDevice](./blu.bludevice)<!-- -->; bluetoothService: BluetoothRemoteGATTService; description: [BluServiceDescription](./blu.bluservicedescription)<!-- -->; } |  |
+|  { device, bluetoothService, description, } | { device: [BluDevice](./blu.bludevice)<!-- -->; bluetoothService: [BluBluetoothRemoteGATTService](./blu.blubluetoothremotegattservice)<!-- -->; description: [BluServiceDescription](./blu.bluservicedescription)<!-- -->; } |  |
 

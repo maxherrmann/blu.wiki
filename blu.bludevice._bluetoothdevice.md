@@ -4,11 +4,11 @@
 
 ## BluDevice.\_bluetoothDevice property
 
-The device's underlying [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API) object.
+The device's underlying Bluetooth interface endpoint.
 
 **Signature:**
 
 ```typescript
 /** @sealed */
-readonly _bluetoothDevice: BluetoothDevice;
+readonly _bluetoothDevice: BluBluetoothDevice;
 ```

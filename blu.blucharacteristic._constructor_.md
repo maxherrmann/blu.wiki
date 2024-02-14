@@ -11,7 +11,7 @@ Construct a Bluetooth characteristic.
 ```typescript
 constructor({ service, bluetoothCharacteristic, description, }: {
         service: BluService;
-        bluetoothCharacteristic: BluetoothRemoteGATTCharacteristic;
+        bluetoothCharacteristic: BluBluetoothRemoteGATTCharacteristic;
         description: BluCharacteristicDescription;
     });
 ```
@@ -20,5 +20,5 @@ constructor({ service, bluetoothCharacteristic, description, }: {
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  { service, bluetoothCharacteristic, description, } | { service: [BluService](./blu.bluservice)<!-- -->; bluetoothCharacteristic: BluetoothRemoteGATTCharacteristic; description: [BluCharacteristicDescription](./blu.blucharacteristicdescription)<!-- -->; } |  |
+|  { service, bluetoothCharacteristic, description, } | { service: [BluService](./blu.bluservice)<!-- -->; bluetoothCharacteristic: [BluBluetoothRemoteGATTCharacteristic](./blu.blubluetoothremotegattcharacteristic)<!-- -->; description: [BluCharacteristicDescription](./blu.blucharacteristicdescription)<!-- -->; } |  |
 

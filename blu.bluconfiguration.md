@@ -17,6 +17,7 @@ export declare class BluConfiguration
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
+|  [bluetoothInterface](./blu.bluconfiguration.bluetoothinterface) | <code>readonly</code> | [BluBluetooth](./blu.blubluetooth) | Active Bluetooth interface. |
 |  [options](./blu.bluconfiguration.options) | <code>readonly</code> | Required&lt;[BluConfigurationOptions](./blu.bluconfigurationoptions)<!-- -->&gt; | Active configuration options. |
 
 ## Methods
@@ -26,4 +27,5 @@ export declare class BluConfiguration
 |  [get()](./blu.bluconfiguration.get) |  | Get active configuration options. |
 |  [restoreDefaults()](./blu.bluconfiguration.restoredefaults) |  | Restore the default configuration. |
 |  [set(options)](./blu.bluconfiguration.set) |  | Set specific configuration options. |
+|  [useBluetoothInterface(bluetoothInterface)](./blu.bluconfiguration.usebluetoothinterface) |  | Use a different Bluetooth interface. |
 

@@ -23,7 +23,7 @@ export default class BluDescriptor extends BluEventEmitter<BluDescriptorEvents>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [\_bluetoothDescriptor](./blu.bludescriptor._bluetoothdescriptor) | <code>readonly</code> | BluetoothRemoteGATTDescriptor | The descriptor's underlying [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API) object. |
+|  [\_bluetoothDescriptor](./blu.bludescriptor._bluetoothdescriptor) | <code>readonly</code> | [BluBluetoothRemoteGATTDescriptor](./blu.blubluetoothremotegattdescriptor) | The descriptor's underlying Bluetooth interface endpoint. |
 |  [characteristic](./blu.bludescriptor.characteristic) | <code>readonly</code> | [BluCharacteristic](./blu.blucharacteristic) | The characteristic associated with this descriptor. |
 |  [description](./blu.bludescriptor.description) | <code>readonly</code> | [BluDescriptorDescription](./blu.bludescriptordescription) | The descriptor's description. |
 |  [responseType](./blu.bludescriptor.responsetype) | <code>readonly</code> | typeof [BluResponse](./blu.bluresponse) | The descriptor's default response type. |

@@ -10,8 +10,9 @@ Properties of a characteristic.
 
 ```typescript
 /** @sealed */
-export declare class BluCharacteristicProperties 
+export declare class BluCharacteristicProperties implements BluetoothCharacteristicProperties 
 ```
+**Implements:** BluetoothCharacteristicProperties
 
 ## Constructors
 
@@ -23,9 +24,14 @@ export declare class BluCharacteristicProperties
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
+|  [authenticatedSignedWrites](./blu.blucharacteristicproperties.authenticatedsignedwrites) | <code>readonly</code> | boolean | Has the characteristic the "Authenticated Signed Writes" capability? |
+|  [broadcast](./blu.blucharacteristicproperties.broadcast) | <code>readonly</code> | boolean | Has the characteristic the "Broadcast" capability? |
+|  [indicate](./blu.blucharacteristicproperties.indicate) | <code>readonly</code> | boolean | Has the characteristic the "Indicate" capability? |
 |  [isListening?](./blu.blucharacteristicproperties.islistening) |  | boolean | _(Optional)_ Is the characteristic currently listening for notifications? |
 |  [notify](./blu.blucharacteristicproperties.notify) | <code>readonly</code> | boolean | Has the characteristic the "Notify" capability? |
 |  [read](./blu.blucharacteristicproperties.read) | <code>readonly</code> | boolean | Has the characteristic the "Read" capability? |
+|  [reliableWrite](./blu.blucharacteristicproperties.reliablewrite) | <code>readonly</code> | boolean | Has the characteristic the "Reliable Write" capability? |
+|  [writableAuxiliaries](./blu.blucharacteristicproperties.writableauxiliaries) | <code>readonly</code> | boolean | Has the characteristic the "Writable Auxiliaries" capability? |
 |  [write](./blu.blucharacteristicproperties.write) | <code>readonly</code> | boolean | Has the characteristic the "Write" capability? |
 |  [writeWithoutResponse](./blu.blucharacteristicproperties.writewithoutresponse) | <code>readonly</code> | boolean | Has the characteristic the "Write without response" capability? |
 

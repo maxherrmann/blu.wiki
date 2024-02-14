@@ -9,12 +9,12 @@ Construct a Bluetooth device.
 **Signature:**
 
 ```typescript
-constructor(bluetoothDevice: BluetoothDevice);
+constructor(bluetoothDevice: BluBluetoothDevice);
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  bluetoothDevice | BluetoothDevice | The device's object from the [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API)<!-- -->. |
+|  bluetoothDevice | [BluBluetoothDevice](./blu.blubluetoothdevice) | The device's underlying Bluetooth interface endpoint. |
 

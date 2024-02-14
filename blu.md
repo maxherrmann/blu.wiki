@@ -10,7 +10,7 @@ Blu: The type-safe framework for interacting with Bluetooth Low Energy devices f
 
 |  Class | Description |
 |  --- | --- |
-|  [BluBluetooth](./blu.blubluetooth) | Bluetooth handler. |
+|  [BluBluetoothState](./blu.blubluetoothstate) | Bluetooth state handler. |
 |  [BluCharacteristic](./blu.blucharacteristic) | Bluetooth characteristic. |
 |  [BluCharacteristicDescription](./blu.blucharacteristicdescription) | Description for a Bluetooth characteristic. |
 |  [BluCharacteristicError](./blu.blucharacteristicerror) | Characteristic error. |
@@ -57,7 +57,14 @@ Blu: The type-safe framework for interacting with Bluetooth Low Energy devices f
 
 |  Interface | Description |
 |  --- | --- |
-|  [BluBluetoothEvents](./blu.blubluetoothevents) | Bluetooth events. |
+|  [BluBluetooth](./blu.blubluetooth) | The Web Bluetooth <code>Bluetooth</code> interface required by Blu. |
+|  [BluBluetoothDevice](./blu.blubluetoothdevice) | The Web Bluetooth <code>BluetoothDevice</code> interface required by Blu. |
+|  [BluBluetoothLEScan](./blu.blubluetoothlescan) | The Web Bluetooth <code>BluetoothLEScan</code> interface required by Blu. |
+|  [BluBluetoothRemoteGATTCharacteristic](./blu.blubluetoothremotegattcharacteristic) | The Web Bluetooth <code>BluetoothRemoteGATTCharacteristic</code> interface required by Blu. |
+|  [BluBluetoothRemoteGATTDescriptor](./blu.blubluetoothremotegattdescriptor) | The Web Bluetooth <code>BluetoothRemoteGATTDescriptor</code> interface required by Blu. |
+|  [BluBluetoothRemoteGATTServer](./blu.blubluetoothremotegattserver) | The Web Bluetooth <code>BluetoothRemoteGATTServer</code> interface required by Blu. |
+|  [BluBluetoothRemoteGATTService](./blu.blubluetoothremotegattservice) | The Web Bluetooth <code>BluetoothRemoteGATTService</code> interface required by Blu. |
+|  [BluBluetoothStateEvents](./blu.blubluetoothstateevents) | Bluetooth state events. |
 |  [BluCharacteristicEvents](./blu.blucharacteristicevents) | Characteristic events. |
 |  [BluConfigurationOptions](./blu.bluconfigurationoptions) | Configuration options. |
 |  [BluDescriptorEvents](./blu.bludescriptorevents) | Descriptor events. |
@@ -70,7 +77,7 @@ Blu: The type-safe framework for interacting with Bluetooth Low Energy devices f
 |  Variable | Description |
 |  --- | --- |
 |  [\_default](./blu._default) | Blu's default export. |
-|  [bluetooth](./blu.bluetooth) | Blu's global Bluetooth handler. |
+|  [bluetooth](./blu.bluetooth) | Blu's global Bluetooth state handler. |
 |  [configuration](./blu.configuration) | Blu's global configuration. |
 |  [convert](./blu.convert) | Blu's global data converter. |
 |  [eventEmitter](./blu.eventemitter) | Blu's event emitter base. |

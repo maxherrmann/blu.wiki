@@ -23,7 +23,7 @@ export default class BluService extends BluEventEmitter<BluServiceEvents>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [\_bluetoothService](./blu.bluservice._bluetoothservice) | <code>readonly</code> | BluetoothRemoteGATTService | The service's underlying [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API) object. |
+|  [\_bluetoothService](./blu.bluservice._bluetoothservice) | <code>readonly</code> | [BluBluetoothRemoteGATTService](./blu.blubluetoothremotegattservice) | The service's underlying Bluetooth interface endpoint. |
 |  [characteristics](./blu.bluservice.characteristics) | <code>readonly</code> | [BluCharacteristic](./blu.blucharacteristic)<!-- -->\[\] | The service's discovered characteristics. |
 |  [description](./blu.bluservice.description) | <code>readonly</code> | [BluServiceDescription](./blu.bluservicedescription) | The service's description. |
 |  [device](./blu.bluservice.device) | <code>readonly</code> | [BluDevice](./blu.bludevice) | The device associated with this service. |

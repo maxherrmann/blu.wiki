@@ -4,11 +4,11 @@
 
 ## BluCharacteristic.\_bluetoothCharacteristic property
 
-The characteristic's underlying [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API) object.
+The characteristic's underlying Bluetooth interface endpoint.
 
 **Signature:**
 
 ```typescript
 /** @sealed */
-readonly _bluetoothCharacteristic: BluetoothRemoteGATTCharacteristic;
+readonly _bluetoothCharacteristic: BluBluetoothRemoteGATTCharacteristic;
 ```

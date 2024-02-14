@@ -23,7 +23,7 @@ export default class BluDevice extends BluEventEmitter<BluDeviceEvents>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [\_bluetoothDevice](./blu.bludevice._bluetoothdevice) | <code>readonly</code> | BluetoothDevice | The device's underlying [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API) object. |
+|  [\_bluetoothDevice](./blu.bludevice._bluetoothdevice) | <code>readonly</code> | [BluBluetoothDevice](./blu.blubluetoothdevice) | The device's underlying Bluetooth interface endpoint. |
 |  [characteristics](./blu.bludevice.characteristics) | <code>readonly</code> | [BluCharacteristic](./blu.blucharacteristic)<!-- -->\[\] | The device's discovered characteristics. |
 |  [id](./blu.bludevice.id) | <code>readonly</code> | string | The device's UUID. |
 |  [isConnected](./blu.bludevice.isconnected) | <code>readonly</code> | boolean | Is the device connected? |

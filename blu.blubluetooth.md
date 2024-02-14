@@ -2,35 +2,29 @@
 
 [Home](./ ) &gt; [@blu.js/blu](./blu) &gt; [BluBluetooth](./blu.blubluetooth)
 
-## BluBluetooth class
+## BluBluetooth interface
 
-Bluetooth handler.
+The Web Bluetooth `Bluetooth` interface required by Blu.
 
 **Signature:**
 
 ```typescript
-/** @sealed */
-export declare class BluBluetooth extends BluEventEmitter<BluBluetoothEvents> 
+export interface BluBluetooth extends EventTarget 
 ```
-**Extends:** [BluEventEmitter](./blu.blueventemitter)<!-- -->&lt;[BluBluetoothEvents](./blu.blubluetoothevents)<!-- -->&gt;
+**Extends:** EventTarget
 
-## Constructors
+## Remarks
 
-|  Constructor | Modifiers | Description |
-|  --- | --- | --- |
-|  [(constructor)()](./blu.blubluetooth._constructor_) |  | Construct a Bluetooth handler. |
+Based on [https://developer.mozilla.org/en-US/docs/Web/API/Bluetooth](https://developer.mozilla.org/en-US/docs/Web/API/Bluetooth)<!-- -->.
+
+\*\*Must\*\* dispatch `availabilitychanged` events.
 
 ## Properties
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [connectedDevice](./blu.blubluetooth.connecteddevice) | <code>readonly</code> | [BluDevice](./blu.bludevice) \| null | The primary, i.e. first connected, device. <code>null</code> if there is no device connected. |
-|  [connectedDevices](./blu.blubluetooth.connecteddevices) | <code>readonly</code> | [BluDevice](./blu.bludevice)<!-- -->\[\] | All connected devices. |
-|  [isSupported](./blu.blubluetooth.issupported) | <code>readonly</code> | boolean | Is Bluetooth supported? |
-
-## Methods
-
-|  Method | Modifiers | Description |
-|  --- | --- | --- |
-|  [isAvailable()](./blu.blubluetooth.isavailable) |  | Is Bluetooth available? |
+|  [getAvailability](./blu.blubluetooth.getavailability) |  | () =&gt; Promise&lt;boolean&gt; |  |
+|  [getDevices?](./blu.blubluetooth.getdevices) |  | () =&gt; Promise&lt;[BluBluetoothDevice](./blu.blubluetoothdevice)<!-- -->\[\]&gt; | _(Optional)_ |
+|  [requestDevice](./blu.blubluetooth.requestdevice) |  | (options?: RequestDeviceOptions) =&gt; Promise&lt;[BluBluetoothDevice](./blu.blubluetoothdevice)<!-- -->&gt; |  |
+|  [requestLEScan?](./blu.blubluetooth.requestlescan) |  | (options?: BluetoothLEScanOptions) =&gt; Promise&lt;[BluBluetoothLEScan](./blu.blubluetoothlescan)<!-- -->&gt; | _(Optional)_ |
 

@@ -10,7 +10,7 @@ Perform a GATT operation on this device.
 
 ```typescript
 /** @sealed */
-performGATTOperation<ResultType>(operation: () => Promise<ResultType>): Promise<unknown>;
+performGATTOperation<ResultType>(operation: () => Promise<ResultType>): Promise<ResultType>;
 ```
 
 ## Parameters
@@ -21,7 +21,7 @@ performGATTOperation<ResultType>(operation: () => Promise<ResultType>): Promise<
 
 **Returns:**
 
-Promise&lt;unknown&gt;
+Promise&lt;ResultType&gt;
 
 A `Promise` that resolves with the result of the GATT operation.
 

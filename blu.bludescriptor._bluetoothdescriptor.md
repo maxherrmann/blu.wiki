@@ -4,11 +4,11 @@
 
 ## BluDescriptor.\_bluetoothDescriptor property
 
-The descriptor's underlying [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API) object.
+The descriptor's underlying Bluetooth interface endpoint.
 
 **Signature:**
 
 ```typescript
 /** @sealed */
-readonly _bluetoothDescriptor: BluetoothRemoteGATTDescriptor;
+readonly _bluetoothDescriptor: BluBluetoothRemoteGATTDescriptor;
 ```

@@ -10,11 +10,11 @@ Read the characteristic's value.
 
 ```typescript
 /** @sealed */
-readValue(): Promise<DataView | undefined>;
+readValue(): Promise<DataView>;
 ```
 **Returns:**
 
-Promise&lt;DataView \| undefined&gt;
+Promise&lt;DataView&gt;
 
 ## Exceptions
 

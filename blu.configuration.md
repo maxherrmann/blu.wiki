@@ -22,7 +22,7 @@ Handles everything related to the configuration of the Blu framework.
 
 - `deviceScannerConfig`<!-- -->: `{ acceptAllDevices: true }`
 
-- `deviceType`<!-- -->: [BluDevice](./blu.bludevice)
+- `deviceType`<!-- -->: [BluDevice](./blu.bludevice) itself
 
 - `deviceProtocolMatching`<!-- -->: `"default"`
 

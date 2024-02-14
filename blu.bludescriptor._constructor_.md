@@ -11,7 +11,7 @@ Construct a Bluetooth descriptor.
 ```typescript
 constructor({ characteristic, bluetoothDescriptor, description, }: {
         characteristic: BluCharacteristic;
-        bluetoothDescriptor: BluetoothRemoteGATTDescriptor;
+        bluetoothDescriptor: BluBluetoothRemoteGATTDescriptor;
         description: BluDescriptorDescription;
     });
 ```
@@ -20,5 +20,5 @@ constructor({ characteristic, bluetoothDescriptor, description, }: {
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  { characteristic, bluetoothDescriptor, description, } | { characteristic: [BluCharacteristic](./blu.blucharacteristic)<!-- -->; bluetoothDescriptor: BluetoothRemoteGATTDescriptor; description: [BluDescriptorDescription](./blu.bludescriptordescription)<!-- -->; } |  |
+|  { characteristic, bluetoothDescriptor, description, } | { characteristic: [BluCharacteristic](./blu.blucharacteristic)<!-- -->; bluetoothDescriptor: [BluBluetoothRemoteGATTDescriptor](./blu.blubluetoothremotegattdescriptor)<!-- -->; description: [BluDescriptorDescription](./blu.bludescriptordescription)<!-- -->; } |  |
 
